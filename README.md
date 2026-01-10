@@ -27,7 +27,7 @@ This project analyzes Walmart’s weekly sales data to identify sales patterns, 
 ## Files in This Repository ##
 
 -> 'Walmart_Sales_Project.ipynb' – Complete analysis & code
--> 'Walmart_Sales.pdf' – Executive business report
+-> 'Walmart_Sales_Analysis.pdf' 
 
 ## Author ##
 
